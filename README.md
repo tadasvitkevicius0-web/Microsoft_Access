@@ -56,7 +56,7 @@ Steps in Microsoft Access (I chose Customer table as an example):
 •	First Name
 •	Last Name
 •	Post Code
-2.	Under the First Name field in query properties (in criteria field) I have entered:
+2.	Under the First Name field in query properties (in Criteria field) I have entered:
 [Enter customer name]
 So that every time I want to research for a customer, I simply need to enter his name in parameter prompt and his chosen personal details will pop-up without need of manual searching through the dataset.
 Here it is:
