@@ -12,7 +12,7 @@ I used AutoNumber for Primary Keys (PK) so that MS Access gives every new record
 ###AC 5.3 
 
 Relationships and Referential Integrity:
-I opened the Relationships window in MS Access to connect all six tables using One-to-Many relationships. I did this by linking Primary and Foreign Keys from different tables.
+I opened the Relationship window in MS Access to connect all six tables using One-to-Many relationship. I did this by linking Primary and Foreign Keys from different tables.
 The connections are:
 •	Customer.Customer ID connects to Order.Customer ID
 •	Order.Order ID connects to OrderItem.Order ID
@@ -39,13 +39,13 @@ To avoid mistakes when staff is entering data, I have added validation rules dir
 ###3.2 
 
 Spreadsheet Data Import Evidence:
-I used External Data tool in MS Access to bring the customer and sandwich data from Excel into the database.
+I used External Data tool in MS Access to bring the Customer and Sandwich data from Excel into the database.
 
 Visual proof:
  <img width="975" height="531" alt="image" src="https://github.com/user-attachments/assets/430d6772-78f1-4e21-8fec-8fb8a1b56161" />
 
 
-###Applying queries (1 - 6)
+####Queries:
 
 ###Query 1 & 6: 
 Search Customer By First Name and Sandwich By First Name. 
@@ -76,8 +76,8 @@ A single table query displayed by a sandwich name.
 ###Query no. 2, 4 & 5:
 
 Combining 2 separate tables:
-For my third query method I have connected two tables: 
-I have selected specific fields from each table so that the results would display all of the chosen information from these tables connected together in single query.
+For my second query method I have connected two tables: 
+I have selected specific fields from each table so that the result would display all of the chosen information from these two linked tables in single query.
 I also added criteria so that the validation rule could be applied.
 When I run the query, MS Access ask me to enter a ‘start date’ and an ‘end date’. After entering both dates, it display all matching records within that period, displaying details from (Delivery/Payment and OrderItem) queries.
 This makes it easier to find and check specific details about an order from a specific period without having to search through each table separately, which is enormous amount of work and requires a lot of time.
@@ -101,8 +101,8 @@ As you can see their both linked through Order ID.
 
 ###Query no. 3:
 
-For my third query type I connected three tables: 
-Customer, Order and OrderItem. I have selected specific fields from each table so that the results would display all of the chosen information from these tables connected together in a single query.
+For my third query type I have connected three tables: 
+Customer, Order and OrderItem. I have selected specific fields from each table, so that the result would display all of the chosen information connected together in a single query.
 I had to add a criteria, so I chose to display results by Date/Time field as in Order table. I used the following command:
 Between [Enter start date] and [Enter end date]
 When I run the query, MS Access asked me to enter a ‘start date’ and an ‘end date’. After entering both dates, it displayed all matching records within that period, showing details from (Customer, Order and OrderItem) tables combined in a single query.
@@ -114,7 +114,7 @@ Step-by-step evidence below:
 I also chose a Short Date format while applying Date/Time parameters, so I could simply enter just date at parameter prompt and get the results.
 
 
-###Forms:
+####Forms:
 
 For my forms, I chose six tables: 
 (Customer, Delivery, Order, Order Item, Payment and Sandwich)
