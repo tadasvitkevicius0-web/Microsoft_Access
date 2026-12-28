@@ -2,6 +2,7 @@
 Database based on relationship, queries and forms.
 
 ###AC 5.1 & AC 5.2 
+
 Table Creation, Data Types, and Field Sizes:
 Using a design process, I created six separate tables in Microsoft Access: Customer, Order, Sandwich, Order-Item, Delivery, and Payment.
 I have changed the default MS Access text size of 255 characters and set smaller field sizes where needed. This help me to keep data within the limits I have chosen. For example, the Post Code field in the Customer and Delivery tables is limited to 8 characters. First Name field is limited to 30 characters, while order and payment status is limited to only 15 characters.
@@ -9,6 +10,7 @@ I used AutoNumber for Primary Keys (PK) so that MS Access gives every new record
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/495f394f-17a8-4a5a-99e9-40214103a480" />
 
 ###AC 5.3 
+
 Relationships and Referential Integrity:
 I opened the Relationships window in MS Access to connect all six tables using One-to-Many relationships. I did this by linking Primary and Foreign Keys from different tables.
 The connections are:
@@ -22,6 +24,7 @@ When setting up these relationships, I also ticked the "Enforce Referential Inte
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/c8247f71-c7c2-456e-a307-308076fda6e7" />
 
 ###AC 5.4 
+
 Data Entry Validation:
 To avoid mistakes when staff is entering data, I have added validation rules directly into the table properties. These rules check the information and stop certain incorrect values from being entered.
 1.	Presence Check (Required Fields): I set the required property to Yes for important fields like (First Name, Last Name, Sandwich Name, and Quantity). It means a record cannot be saved if any of these fields is left empty.
@@ -35,12 +38,14 @@ To avoid mistakes when staff is entering data, I have added validation rules dir
 
 ###3.2 Spreadsheet Data Import Evidence:
 I used External Data tool in MS Access to bring the customer and sandwich data from Excel into the database.
+
 Visual proof:
  <img width="975" height="531" alt="image" src="https://github.com/user-attachments/assets/430d6772-78f1-4e21-8fec-8fb8a1b56161" />
 
 
 ###Applying queries (1 - 6)
-####Query 1 & 6: 
+
+###Query 1 & 6: 
 Search Customer By First Name and Sandwich By First Name. 
 The purpose is to find customer information by entering their name instead of manually searching through the Customer table and the same way logic is applied for Sandwich By Name query.
 Steps in Microsoft Access (I chose Customer table as an example):
@@ -54,7 +59,7 @@ Steps in Microsoft Access (I chose Customer table as an example):
 So that every time I want to research for a customer, I simply need to enter his name in parameter prompt and his chosen personal details will pop-up without need of manual searching through the dataset.
 Here it is:
 
-####Query no. 1
+###Query no. 1
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/cf57053b-a6ac-4800-81fd-90dc761b0cf9" />
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/5fea0a54-2547-442e-8288-68ea39ae5a64" />
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/eaecb9ef-03bd-439a-82e0-945646ce5df6" />
@@ -67,6 +72,7 @@ From all of the list only a record with my chosen name gets displayed. It is sin
 A single table query displayed by a sandwich name.
 
 ###Query no. 2, 4 & 5:
+
 Combining 2 separate tables:
 For my third query method I have connected two tables: 
 I have selected specific fields from each table so that the results would display all of the chosen information from these tables connected together in single query.
