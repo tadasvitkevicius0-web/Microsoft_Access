@@ -100,6 +100,7 @@ These results were found by adding a sandwich name.
 As you can see their both linked through Order ID.
 
 ###Query no. 3:
+
 For my third query type I connected three tables: 
 Customer, Order and OrderItem. I have selected specific fields from each table so that the results would display all of the chosen information from these tables connected together in a single query.
 I had to add a criteria, so I chose to display results by Date/Time field as in Order table. I used the following command:
@@ -114,6 +115,7 @@ I also chose a Short Date format while applying Date/Time parameters, so I could
 
 
 ###Forms:
+
 For my forms, I chose six tables: 
 (Customer, Delivery, Order, Order Item, Payment and Sandwich)
 I selected the fields I needed for my Form from all available tables. I created a form based on a query table.
