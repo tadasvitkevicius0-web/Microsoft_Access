@@ -36,7 +36,9 @@ To avoid mistakes when staff is entering data, I have added validation rules dir
 <img width="975" height="522" alt="image" src="https://github.com/user-attachments/assets/b78f03c7-57e0-47d8-a81e-00e75cb44df2" />
  
 
-###3.2 Spreadsheet Data Import Evidence:
+###3.2 
+
+Spreadsheet Data Import Evidence:
 I used External Data tool in MS Access to bring the customer and sandwich data from Excel into the database.
 
 Visual proof:
